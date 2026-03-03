@@ -8,6 +8,8 @@ SRCS = $(SRCS_DIR)/main.c \
 	   $(SRCS_DIR)/app/app.c \
 	   $(SRCS_DIR)/app/lifecycle.c \
 	   $(SRCS_DIR)/render/window.c \
+	   $(SRCS_DIR)/render/render.c \
+	   $(SRCS_DIR)/projection/isometric.c \
 	   $(SRCS_DIR)/map/map.c
 
 BUILD_DIR = build

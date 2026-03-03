@@ -7,8 +7,11 @@
 
 #include "my_world.h"
 #include "app.h"
+#include "render.h"
 
 #include <SFML/Graphics.h>
+
+static const sfColor SKY_BLUE = {130, 200, 229, 255};
 
 static void handle_window_events(editor_t *editor)
 {
@@ -33,7 +36,8 @@ int editor_loop(editor_t *editor)
         return FAILURE_EXIT;
     while (editor->running && sfRenderWindow_isOpen(editor->window)) {
         handle_events(editor);
-        sfRenderWindow_clear(editor->window, sfBlack);
+        sfRenderWindow_clear(editor->window, SKY_BLUE);
+        draw_map(editor->window, &editor->map);
         sfRenderWindow_display(editor->window);
     }
     return SUCCESS_EXIT;
