@@ -5,9 +5,9 @@
 ** main entry file
 */
 
-#include "my_world.h"
+#include "app.h"
 
 int main(void)
 {
-    return SUCCESS_EXIT;
+    return editor_run();
 }

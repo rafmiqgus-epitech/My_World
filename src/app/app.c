@@ -1,0 +1,43 @@
+/*
+** EPITECH PROJECT, 2026
+** app.c
+** File description:
+** app lifecycle and orchestration
+*/
+
+#include "app.h"
+#include "window.h"
+
+#include <stdbool.h>
+#include <stdlib.h>
+#include <time.h>
+
+void editor_init(editor_t *editor)
+{
+    srand((unsigned)time(NULL));
+    editor->window = init_editor_window();
+    editor->clock = sfClock_create();
+    editor->fps = 0;
+    editor->running = (editor->window != NULL && editor->clock != NULL);
+}
+
+void editor_destroy(editor_t *editor)
+{
+    if (editor == NULL)
+        return;
+    if (editor->clock != NULL)
+        sfClock_destroy(editor->clock);
+    if (editor->window != NULL)
+        sfRenderWindow_destroy(editor->window);
+}
+
+int editor_run(void)
+{
+    editor_t editor = {0};
+    int loop_exit_code;
+
+    editor_init(&editor);
+    loop_exit_code = editor_loop(&editor);
+    editor_destroy(&editor);
+    return loop_exit_code;
+}

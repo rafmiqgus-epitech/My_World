@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+my_world
+
+# lib/my generated artifacts
+lib/libmy.a
+lib/my/libmy.a
+lib/my/obj/
+
+# Headers copied by lib/my build
+include/my.h
+include/my_macro_abs.h
+include/result_pattern_design.h
+
+# Criterion output
+tests/myworld_tests
+*.gcno
+*.gcda

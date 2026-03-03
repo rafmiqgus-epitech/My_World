@@ -1,10 +1,13 @@
 NAME = my_world
 CC = epiclang
-CFLAGS = -Wall -Wextra -Iinclude -g3
-LDFLAGS = -L./lib -lmy -lncurses
+CFLAGS = -Wall -Wextra -Iinclude -g3 $(shell pkg-config --cflags csfml-graphics csfml-window csfml-system csfml-audio)
+LDFLAGS = -L./lib -lmy $(shell pkg-config --libs csfml-graphics csfml-window csfml-system csfml-audio) -lm
 
 SRCS_DIR = src
-SRCS = $(SRCS_DIR)/main.c
+SRCS = $(SRCS_DIR)/main.c \
+	   $(SRCS_DIR)/app/app.c \
+	   $(SRCS_DIR)/app/lifecycle.c \
+	   $(SRCS_DIR)/render/window.c
 
 BUILD_DIR = build
 OBJS_DIR = $(BUILD_DIR)/obj
