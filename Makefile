@@ -7,7 +7,8 @@ SRCS_DIR = src
 SRCS = $(SRCS_DIR)/main.c \
 	   $(SRCS_DIR)/app/app.c \
 	   $(SRCS_DIR)/app/lifecycle.c \
-	   $(SRCS_DIR)/render/window.c
+	   $(SRCS_DIR)/render/window.c \
+	   $(SRCS_DIR)/map/map.c
 
 BUILD_DIR = build
 OBJS_DIR = $(BUILD_DIR)/obj
