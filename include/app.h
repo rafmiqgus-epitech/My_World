@@ -12,13 +12,15 @@
     #include <stdbool.h>
     #include <SFML/Graphics/Types.h>
     #include <SFML/System/Vector2.h>
+    #include "map.h"
 
 typedef struct editor_s {
     sfRenderWindow *window;
     sfClock *clock;
     sfEvent event;
-    bool running;
     float fps;
+    map_t map;
+    bool running;
 } editor_t;
 
 int editor_run(void);

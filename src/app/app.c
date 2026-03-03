@@ -6,6 +6,7 @@
 */
 
 #include "app.h"
+#include "map.h"
 #include "window.h"
 
 #include <stdbool.h>
@@ -14,11 +15,15 @@
 
 void editor_init(editor_t *editor)
 {
+    bool map_created = map_init(&editor->map, DEFAULT_MAP_W, DEFAULT_MAP_H,
+        DEFAULT_TILE_SIZE);
+
     srand((unsigned)time(NULL));
     editor->window = init_editor_window();
     editor->clock = sfClock_create();
     editor->fps = 0;
-    editor->running = (editor->window != NULL && editor->clock != NULL);
+    editor->running = (editor->window != NULL && editor->clock != NULL
+        && map_created);
 }
 
 void editor_destroy(editor_t *editor)
@@ -29,6 +34,7 @@ void editor_destroy(editor_t *editor)
         sfClock_destroy(editor->clock);
     if (editor->window != NULL)
         sfRenderWindow_destroy(editor->window);
+    map_destroy(&editor->map);
 }
 
 int editor_run(void)
