@@ -9,6 +9,7 @@
 #include "map.h"
 #include "window.h"
 
+#include <SFML/Graphics/RenderWindow.h>
 #include <stdbool.h>
 #include <stdlib.h>
 #include <time.h>
@@ -32,8 +33,10 @@ void editor_destroy(editor_t *editor)
         return;
     if (editor->clock != NULL)
         sfClock_destroy(editor->clock);
-    if (editor->window != NULL)
+    if (editor->window != NULL) {
+        sfRenderWindow_close(editor->window);
         sfRenderWindow_destroy(editor->window);
+    }
     map_destroy(&editor->map);
 }
 
