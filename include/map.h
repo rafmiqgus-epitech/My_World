@@ -12,6 +12,7 @@
     #define DEFAULT_TILE_SIZE 3.0f
 
     #include <stdbool.h>
+    #include <SFML/Graphics.h>
 
 typedef struct tile_s {
     float height;
@@ -22,9 +23,13 @@ typedef struct map_s {
     unsigned int height;
     float tile_size;
     tile_t *tiles;
+    int selected_x;
+    int selected_y;
 } map_t;
 
 bool map_init(map_t *map, unsigned w, unsigned h, float tile_size);
 void map_destroy(map_t *map);
+sfVector2f get_map_origin(const map_t *map);
+void get_map_bounds(const map_t *map, float bounds[4]);
 
 #endif /* !MAP_H_ */
