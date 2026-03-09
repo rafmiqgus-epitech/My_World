@@ -1,3 +1,10 @@
+/*
+** EPITECH PROJECT, 2026
+** MY_MACRO_ABS_H_
+** File description:
+** MY_MACRO_ABS_H_
+*/
+
 #ifndef MY_MACRO_ABS_H_
     #define MY_MACRO_ABS_H_
 

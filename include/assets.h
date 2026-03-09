@@ -2,7 +2,7 @@
 ** EPITECH PROJECT, 2026
 ** assets.h
 ** File description:
-**
+** asset
 */
 
 #ifndef ASSETS_H_
