@@ -9,6 +9,7 @@
 #include "app.h"
 #include "assets.h"
 #include "map.h"
+#include "projection.h"
 
 #include <SFML/Graphics/Types.h>
 #include <SFML/Graphics/VertexArray.h>
