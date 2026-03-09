@@ -46,7 +46,8 @@ void handle_keyboard_input(map_t *map, editor_t *editor)
         return;
     key = editor->event.key.code;
     if (key != sfKeyLeft && key != sfKeyRight &&
-        key != sfKeyUp && key != sfKeyDown)
+        key != sfKeyUp && key != sfKeyDown && key != sfKeyZ &&
+        key != sfKeyS)
         return;
     move_selection(map, editor, key);
     change_height(map, editor, key);
