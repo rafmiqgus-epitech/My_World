@@ -12,6 +12,7 @@
     #include <stdbool.h>
     #include <SFML/Graphics/Types.h>
     #include <SFML/System/Vector2.h>
+    #include "assets.h"
     #include "map.h"
 
 typedef struct editor_s {
@@ -20,6 +21,7 @@ typedef struct editor_s {
     sfEvent event;
     float fps;
     map_t map;
+    assets_t assets;
     bool running;
 } editor_t;
 

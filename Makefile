@@ -10,6 +10,7 @@ SRCS = $(SRCS_DIR)/main.c \
 	   $(SRCS_DIR)/render/window.c \
 	   $(SRCS_DIR)/render/tiles.c \
 	   $(SRCS_DIR)/render/render.c \
+	   $(SRCS_DIR)/render/assets.c \
 	   $(SRCS_DIR)/projection/isometric.c \
 	   $(SRCS_DIR)/map/map.c \
 	   $(SRCS_DIR)/input/events.c

@@ -8,6 +8,7 @@
 #include "app.h"
 #include "map.h"
 #include "window.h"
+#include "assets.h"
 
 #include <SFML/Graphics/RenderWindow.h>
 #include <stdbool.h>
@@ -46,6 +47,8 @@ int editor_run(void)
     int loop_exit_code;
 
     editor_init(&editor);
+    if (!assets_init(&editor.assets))
+        return EXIT_FAILURE;
     loop_exit_code = editor_loop(&editor);
     editor_destroy(&editor);
     return loop_exit_code;
