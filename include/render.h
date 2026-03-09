@@ -11,7 +11,10 @@
     #include <SFML/Graphics.h>
     #include <stdbool.h>
     #include "map.h"
+    #include "app.h"
+    #include "assert.h"
 
 bool draw_map(sfRenderWindow *window, const map_t *map);
+bool render(editor_t *editor, assets_t *assets);
 
 #endif /* !RENDER_H_ */
