@@ -10,15 +10,16 @@ SRCS = $(SRCS_DIR)/main.c \
 	   $(SRCS_DIR)/render/window.c \
 	   $(SRCS_DIR)/render/tiles.c \
 	   $(SRCS_DIR)/render/render.c \
+	   $(SRCS_DIR)/render/buttons.c \
 	   $(SRCS_DIR)/render/assets.c \
 	   $(SRCS_DIR)/render/textures.c \
 	   $(SRCS_DIR)/projection/isometric.c \
 	   $(SRCS_DIR)/map/map.c \
+	   $(SRCS_DIR)/map/grid.c \
 	   $(SRCS_DIR)/input/events.c \
 	   $(SRCS_DIR)/input/keyboard.c \
 	   $(SRCS_DIR)/input/mouse.c \
 	   $(SRCS_DIR)/tools/selection.c \
-       $(SRCS_DIR)/tools/toolbar.c \
 
 BUILD_DIR = build
 OBJS_DIR = $(BUILD_DIR)/obj

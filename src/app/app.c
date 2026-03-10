@@ -24,6 +24,7 @@ void editor_init(editor_t *editor)
     editor->window = init_editor_window();
     editor->clock = sfClock_create();
     editor->fps = 0;
+    editor->active_button = BUTTON_ACTION_RAISE;
     editor->running = (editor->window != NULL && editor->clock != NULL
         && map_created);
 }

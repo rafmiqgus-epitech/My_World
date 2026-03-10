@@ -29,6 +29,8 @@ typedef struct map_s {
 
 bool map_init(map_t *map, unsigned w, unsigned h, float tile_size);
 void map_destroy(map_t *map);
+void map_reset_heights(map_t *map);
+bool map_resize(map_t *map, unsigned w, unsigned h);
 sfVector2f get_map_origin(const map_t *map);
 void get_map_bounds(const map_t *map, float bounds[4]);
 

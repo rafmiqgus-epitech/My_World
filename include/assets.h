@@ -23,6 +23,7 @@ typedef struct {
 typedef struct {
     sfTexture *sky_texture;
     sfSprite *sky_sprite;
+    sfFont *ui_font;
     tile_textures_t tiles;
 } assets_t;
 

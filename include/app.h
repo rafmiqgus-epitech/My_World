@@ -13,6 +13,7 @@
     #include <SFML/Graphics/Types.h>
     #include <SFML/System/Vector2.h>
     #include "assets.h"
+    #include "button.h"
     #include "map.h"
 
 typedef struct editor_s {
@@ -22,6 +23,7 @@ typedef struct editor_s {
     float fps;
     map_t map;
     assets_t assets;
+    button_action_t active_button;
     bool running;
 } editor_t;
 
