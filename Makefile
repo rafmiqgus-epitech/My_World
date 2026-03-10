@@ -18,6 +18,7 @@ SRCS = $(SRCS_DIR)/main.c \
 	   $(SRCS_DIR)/input/keyboard.c \
 	   $(SRCS_DIR)/input/mouse.c \
 	   $(SRCS_DIR)/tools/selection.c \
+       $(SRCS_DIR)/tools/toolbar.c \
 
 BUILD_DIR = build
 OBJS_DIR = $(BUILD_DIR)/obj

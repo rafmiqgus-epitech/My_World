@@ -10,6 +10,7 @@
 #include "assets.h"
 #include "map.h"
 #include "projection.h"
+#include "toolbar.h"
 
 #include <SFML/Graphics/Types.h>
 #include <SFML/Graphics/VertexArray.h>
@@ -25,6 +26,7 @@ bool render(editor_t *editor, assets_t *assets)
     draw_map_wireframe(editor->window, &editor->map);
     draw_selected_point(editor->window, &editor->map,
         editor->map.selected_x, editor->map.selected_y);
+    toolbar_render(editor->window);
     return true;
 }
 
