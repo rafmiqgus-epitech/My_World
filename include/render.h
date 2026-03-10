@@ -18,5 +18,7 @@ bool draw_map_wireframe(sfRenderWindow *window, const map_t *map);
 bool render(editor_t *editor, assets_t *assets);
 bool draw_selected_point(sfRenderWindow *window, const map_t *map,
     int selected_x, int selected_y);
+bool draw_tile_textures(sfRenderWindow *window, const map_t *map,
+    const assets_t *assets);
 
 #endif /* !RENDER_H_ */

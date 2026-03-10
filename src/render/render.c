@@ -21,6 +21,7 @@ static const sfColor SELECTION_COLOR = {255, 64, 64, 255};
 bool render(editor_t *editor, assets_t *assets)
 {
     sfRenderWindow_drawSprite(editor->window, assets->sky_sprite, NULL);
+    draw_tile_textures(editor->window, &editor->map, assets);
     draw_map_wireframe(editor->window, &editor->map);
     draw_selected_point(editor->window, &editor->map,
         editor->map.selected_x, editor->map.selected_y);
