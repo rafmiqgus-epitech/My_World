@@ -45,6 +45,10 @@ void handle_keyboard_input(map_t *map, editor_t *editor)
     if (editor->event.type != sfEvtKeyPressed)
         return;
     key = editor->event.key.code;
+    if (key == sfKeyEscape) {
+        editor->running = false;
+        return;
+    }
     if (key != sfKeyLeft && key != sfKeyRight &&
         key != sfKeyUp && key != sfKeyDown && key != sfKeyZ &&
         key != sfKeyS)

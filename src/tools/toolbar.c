@@ -18,7 +18,7 @@ static void draw_toolbar_button(sfRenderWindow *window, float x, float y,
 
     if (button == NULL)
         return;
-    sfRectangleShape_setSize(button, (sfVector2f){120.0f, 36.0f});
+    sfRectangleShape_setSize(button, (sfVector2f){50.0f, 36.0f});
     sfRectangleShape_setPosition(button, (sfVector2f){x, y});
     sfRectangleShape_setFillColor(button, *color);
     sfRenderWindow_drawRectangleShape(window, button, NULL);

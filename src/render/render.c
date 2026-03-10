@@ -17,8 +17,6 @@
 #include <SFML/Graphics/CircleShape.h>
 #include <SFML/System/Vector2.h>
 
-static const sfColor SELECTION_COLOR = {255, 64, 64, 255};
-
 bool render(editor_t *editor, assets_t *assets)
 {
     sfRenderWindow_drawSprite(editor->window, assets->sky_sprite, NULL);
@@ -36,6 +34,7 @@ bool draw_selected_point(sfRenderWindow *window, const map_t *map,
     sfVector2f origin;
     sfVector2f point;
     sfCircleShape *marker;
+    const sfColor selection_color = {0, 0, 255, 220};
 
     if (window == NULL || map == NULL || map->tiles == NULL)
         return false;
@@ -46,7 +45,7 @@ bool draw_selected_point(sfRenderWindow *window, const map_t *map,
     if (marker == NULL)
         return false;
     sfCircleShape_setRadius(marker, 5.0f);
-    sfCircleShape_setFillColor(marker, SELECTION_COLOR);
+    sfCircleShape_setFillColor(marker, selection_color);
     sfCircleShape_setOrigin(marker, (sfVector2f){5.0f, 5.0f});
     sfCircleShape_setPosition(marker, point);
     sfRenderWindow_drawCircleShape(window, marker, NULL);
