@@ -5,6 +5,7 @@
 ** tile wireframe and fill drawing
 */
 
+#include "my_world.h"
 #include "render.h"
 #include "projection.h"
 #include "window.h"
@@ -59,7 +60,7 @@ static void draw_cell_links(sfRenderWindow *window, const map_t *map,
     }
 }
 
-bool draw_map(sfRenderWindow *window, const map_t *map)
+bool draw_map_wireframe(sfRenderWindow *window, const map_t *map)
 {
     sfVector2f origin;
     size_t count;

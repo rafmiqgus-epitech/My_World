@@ -14,7 +14,7 @@
     #include "app.h"
     #include "assert.h"
 
-bool draw_map(sfRenderWindow *window, const map_t *map);
+bool draw_map_wireframe(sfRenderWindow *window, const map_t *map);
 bool render(editor_t *editor, assets_t *assets);
 bool draw_selected_point(sfRenderWindow *window, const map_t *map,
     int selected_x, int selected_y);
