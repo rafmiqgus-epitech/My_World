@@ -7,9 +7,9 @@
 
 #ifndef MAP_H_
     #define MAP_H_
-    #define DEFAULT_MAP_H 64U
-    #define DEFAULT_MAP_W 64U
-    #define DEFAULT_TILE_SIZE 3.0f
+    #define DEFAULT_MAP_H 32U
+    #define DEFAULT_MAP_W 32U
+    #define DEFAULT_TILE_SIZE 25.0f
 
     #include <stdbool.h>
     #include <SFML/Graphics.h>
